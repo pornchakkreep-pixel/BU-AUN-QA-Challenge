@@ -1,0 +1,31 @@
+:root {
+  /* Christmas & New Year Midnight Pine Palette */
+  --bg: #071310;
+  --bg-deep: #050e0b;
+  --surface: #0e211b;
+  --surface-raised: #152e26;
+  --surface-border: rgba(250, 247, 242, 0.14);
+  --surface-border-strong: rgba(255, 209, 102, 0.28);
+
+  --emerald: #1f7a5c;
+  --crimson: #c92a37;
+  --crimson-hover: #df3644;
+  --gold: #ffd166;
+  --silver: #d7e3fc;
+  --bronze: #df9a67;
+
+  --text: #faf7f2;
+  --muted: #c4d9d0;
+
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  --font-display: 'Space Grotesk', 'Kanit', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --font-heading-th: 'Kanit', 'Noto Sans Thai', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --font-body: 'Noto Sans Thai', 'Noto Sans SC', 'Kanit', system-ui, -apple-system, sans-serif;
+
+  --shadow-card: 0 18px 40px -16px rgba(2, 10, 8, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --shadow-raised: 0 22px 48px -18px rgba(3, 12, 9, 0.88), inset 0 1px 0 rgba(255, 209, 102, 0.12);
+  --shadow-cta: 0 14px 28px -10px rgba(201, 42, 55, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}

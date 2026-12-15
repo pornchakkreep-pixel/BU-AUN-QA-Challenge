@@ -1,0 +1,6 @@
+{
+  "name": "BU Quality Quest: AUN-QA Challenge",
+  "description": "Event Showcase and Campus Gaming Dashboard for BU Quality Quest (Module 01 prototype).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
